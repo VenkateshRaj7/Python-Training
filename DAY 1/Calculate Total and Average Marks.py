@@ -1,0 +1,11 @@
+student_name=input()
+sub1=int(input())
+sub2=int(input())
+sub3=int(input())
+sub4=int(input())
+sub5=int(input())
+total_marks=(sub1+sub2+sub3+sub4+sub5)
+average_marks=(total_marks)/5
+print("Student Name:",student_name)
+print("Total Marks:",total_marks)
+print(f"Average Marks: {average_marks:.2f}")
