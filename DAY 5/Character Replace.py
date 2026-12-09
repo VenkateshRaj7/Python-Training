@@ -1,0 +1,5 @@
+word = input()
+old=input()
+new=input()
+change=word.replace(old,new)
+print(change)

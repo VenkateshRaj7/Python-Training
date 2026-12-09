@@ -1,0 +1,5 @@
+a=input()
+length=len(a)
+print(a[0],end=' ')
+print(a[length//2],end=' ')
+print(a[-1],end=' ')
