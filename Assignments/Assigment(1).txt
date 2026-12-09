@@ -1,0 +1,63 @@
+L, R = map(int, input().split())
+
+both = []
+c3 = 0
+c5 = 0
+
+for i in range(L, R + 1):
+    if i % 3 == 0 and i % 5 == 0:
+        both.append(i)
+    elif i % 3 == 0:
+        c3 += 1
+    elif i % 5 == 0:
+        c5 += 1
+
+print("Numbers:", *both)
+print("Count Divisible by 3 Only:", c3)
+print("Count Divisible by 5 Only:", c5)
+print("Sum Divisible by Both:", sum(both))
+
+---------------------------------------------------------------------------
+
+num = int(input())
+
+while num > 9:
+    add = 0
+    while num > 0:
+        add += num % 10
+        num = num // 10
+    num = add
+
+if num == 1:
+    print("Magic Number")
+else:
+    print("Not a Magic Number")
+
+
+---------------------------------------------------------------------------
+password = input("Enter password: ")
+
+length = 0
+has_upper = False
+has_digit = False
+has_special = False
+
+special_chars = "@#$!%"
+
+for ch in password:
+    length = length + 1
+   
+    if 'A' <= ch <= 'Z':
+        has_upper = True
+        
+    elif '0' <= ch <= '9':
+        has_digit = True
+        
+    elif ch in special_chars:
+        has_special = True
+
+if length >= 8 and has_upper and has_digit and has_special:
+    print("Valid Password")
+else:
+    print("Invalid Password")
+----------------------------------------------------------------------------
